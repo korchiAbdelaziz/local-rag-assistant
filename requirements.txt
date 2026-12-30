@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+httpx>=0.27
+# Production RAG stack (optional, for the full LangChain + Ollama pipeline):
+# langchain>=0.2
+# langchain-ollama>=0.1
+# chromadb>=0.5
