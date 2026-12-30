@@ -1,5 +1,8 @@
 # Local RAG Assistant
 
+![Local RAG Assistant dashboard](assets/dashboard.webp)
+
+
 A privacy-first **Retrieval-Augmented Generation (RAG)** assistant that can be
 trained on the data of any mobile or web application and then guides users in
 real time, answering their questions from the app's own content.
